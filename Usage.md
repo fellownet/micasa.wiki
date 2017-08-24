@@ -1,3 +1,5 @@
+## First login
+
 Once Micasa is running, point your browser to the ip-address of the host, optionally provide the port Micasa is running on:
 
     # In this example, Micasa is running on port 8080
