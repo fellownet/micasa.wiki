@@ -19,7 +19,7 @@ Then install the required packages needed to compile Micasa (some packages might
 
 Then use git to download the source files and start building Micasa:
 
-    git clone
+    git clone https://github.com/fellownet/micasa.git micasa
     cd micasa
     cmake -DDEBUG=OFF -DDATADIR=~/.micasa .
     make
