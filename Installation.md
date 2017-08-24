@@ -2,7 +2,11 @@
 
 ### Precompiled binaries
 
-Precompiled binaries for (Debian-based) Linux are available in the [releases](https://github.com/fellownet/micasa/releases) section of GitHub. Before installing the binary a couple of required libraries need to be installed.
+Precompiled binaries for (Debian-based) Linux are available in the [releases](https://github.com/fellownet/micasa/releases) section of GitHub.
+
+### Compile from source
+
+Before compiling the Micasa binary from source, a couple of required libraries need to be installed.
 
 First, make sure your system is up-to-date:
 
@@ -11,7 +15,7 @@ First, make sure your system is up-to-date:
 
 ## Raspberry Pi
 
-Micasa for the Raspberry Pi needs to be compiled from source.
+Micasa for the Raspberry Pi needs to be compiled from source. Refer to the instructions for Linux on how to do this.
 
 ## MacOSX
 
