@@ -1,10 +1,12 @@
 ## Linux
 
+### Precompiled binaries
+
 Precompiled binaries for (Debian-based) Linux are available in the [releases](https://github.com/fellownet/micasa/releases) section of GitHub. Before installing the binary a couple of required libraries need to be installed.
 
 First, make sure your system is up-to-date:
-    sudo apt-get update
-    sudo apt-get upgrade
+`sudo apt-get update`
+`sudo apt-get upgrade`
 
 ## Raspberry Pi
 
