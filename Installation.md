@@ -15,7 +15,7 @@ First, make sure your system is up-to-date:
 
 Then install the required packages needed to compile Micasa (some packages might have been installed by default, they will be skipped automatically):
 
-    sudo apt-get install git build-essential cmake libssl-dev
+    sudo apt-get install git build-essential cmake libssl-dev libsqlite3-dev libavahi-client-dev
 
 Then use git to download the source files and start building Micasa:
 
