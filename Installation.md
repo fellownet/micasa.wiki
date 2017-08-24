@@ -40,7 +40,7 @@ Then compile the web environment:
     npm install
     npm run build_prod
 
-After both the binary and the web environment are ready, the data directory is created and Micasa can be started. Note that we're running Micasa on port 8080. Ports below 1024 (such as the default http port 80) require additional permissions which are not covered in this wiki as of yet).
+After both the binary and the web environment are ready, Micasa can be started. Note that we're running Micasa on **port 8080**. Ports below 1024 (such as the default http port 80) require additional permissions which are not covered in this wiki as of yet).
 
     cd ..
     mkdir ~/.micasa
