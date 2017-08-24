@@ -6,8 +6,8 @@ Precompiled binaries for (Debian-based) Linux are available in the [releases](ht
 
 First, make sure your system is up-to-date:
 
-`sudo apt-get update`
-`sudo apt-get upgrade`
+    `sudo apt-get update`
+    `sudo apt-get upgrade`
 
 ## Raspberry Pi
 
