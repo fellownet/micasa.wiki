@@ -21,7 +21,7 @@ Then use git to download the source files and start building Micasa:
 
     git clone https://github.com/fellownet/micasa.git micasa
     cd micasa
-    cmake -DDEBUG=OFF -DDATADIR=~/.micasa .
+    cmake .
     make
 
 If no errors occured you'll end up with a micasa binary. The web environment needs to be compiled as well, which is done using [Node.js](https://github.com/nodesource/distributions) and npm. First install the latest version of Node.js:
