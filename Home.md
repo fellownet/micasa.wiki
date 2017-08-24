@@ -1,1 +1,1 @@
-Welcome to the micasa wiki!
+Welcome to the Micasa wiki. Micasa is a software home automation controller designed to interconnect various types of hardware and software. It is designed to run on very lightweight hardware, such as a Raspberry Pi. Micasa is open source and completely free.
