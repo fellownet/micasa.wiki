@@ -6,12 +6,23 @@ Precompiled binaries for (Debian-based) Linux are available in the [releases](ht
 
 ### Compile from source
 
-Before compiling the Micasa binary from source, a couple of required libraries need to be installed.
+Before compiling the Micasa binary from source, a couple of required packages need to be installed.
 
 First, make sure your system is up-to-date:
 
     sudo apt-get update
     sudo apt-get upgrade
+
+Then install the required packages needed to compile Micasa (some packages might have been installed by default, they will be skipped automatically):
+
+    sudo apt-get install git build-essential cmake
+
+Then use git to download the source files and start building Micasa:
+
+    git clone
+    cd micasa
+    cmake -DDEBUG=OFF -DDATADIR=~/.micasa .
+    make
 
 ## Raspberry Pi
 
