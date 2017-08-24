@@ -27,11 +27,11 @@ Then use git to download the source files and start building Micasa:
 If no errors occured you'll end up with a micasa binary. The web environment needs to be compiled as well, which is done using [Node.js](https://github.com/nodesource/distributions) and npm:
 
     # Using Ubuntu
-    curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+    curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
     sudo apt-get install -y nodejs
 
     # Using Debian, as root
-    curl -sL https://deb.nodesource.com/setup_6.x | bash -
+    curl -sL https://deb.nodesource.com/setup_8.x | bash -
     apt-get install -y nodejs
 
 ## Raspberry Pi
