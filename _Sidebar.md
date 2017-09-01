@@ -4,5 +4,3 @@
 * [Installation](installation)
 * [Usage](usage)
 * [Plugins](plugins)
-
-* plaap
