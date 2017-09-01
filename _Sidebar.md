@@ -1,6 +1,6 @@
 # Index
 
-* [Introduction](introduction)
+* [Home](home)
 * [Installation](installation)
 * [Usage](usage)
 * [Plugins](plugins)
