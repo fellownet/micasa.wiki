@@ -1,0 +1,3 @@
+## HomeKit
+
+To enable control of your accessories and devices from your iOS devices, the HomeKit plugin is available. Add this plugin to your system and all compatible devices will gain a setting that allows the device to communicate with your iOS devices. Not all device types are supported by the combination of Micasa / HomeKit, but most of the often used types are, such as switches, lights, fans, motion detecters and more.
