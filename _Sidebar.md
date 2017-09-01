@@ -1,6 +1,6 @@
 # Index
 
-Home
+[Home](home)
 Installation
 Usage
 Plugins
