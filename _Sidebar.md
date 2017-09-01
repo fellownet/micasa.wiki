@@ -1,6 +1,6 @@
-Index
+# Index
 
-Introduction
+Home
 Installation
 Usage
 Plugins
