@@ -1,2 +1,0 @@
-On most Linux systems non-root users have no permission to access the ttyUSB* ports. This can be solved by adding the user that runs Micasa to the **dialout** group.
-sudo usermod -a -G dialout USERNAME
