@@ -16,3 +16,5 @@ On most Linux systems non-root users have no permission to access the **ttyUSB**
 On Raspberry Pi's, to access to the **spidev*** ports a user needs to be added to the **spi** group.
 
     sudo usermod -a -G spi USERNAME
+
+You will need to log out and back in for this to take effect.
